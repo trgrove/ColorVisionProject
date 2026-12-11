@@ -77,3 +77,48 @@ Color 1 and color 3 are visible and not too close in color.
 Color 2 and color 3 are visible and not too close in color.
 
 ```
+
+Here is an example of version 3.0 running:
+
+```
+This program evaluates 3 colors in a pallete.
+Introduction ===================================================================================================================================================
+Welcome to my pallete evaluation for people with certain types of colorblindness!
+This program can evaluate three colors and tell you whether the color is visible at all, [i.e. if it's too dark/light]
+and compare whether two colors are too close in similarity for someone with either tritanopia, deuteranopia, or protanopia to be able to differentiate between.
+I'm using a variation of the euclidian distance equation to measure the distance between colors in RGB form!
+I highly reccommed looking into it, very insteresting!!
+=================================================================================================================================================================
+Please enter type of colorblindness below:
+ (protanopia, deuteranopia, tritanopia)
+tritanopia
+TYPE OF COLOR BLINDNESS SELECTED: [tritanopia]
+------------------------------------------------------------------------------------------------------------------------------------------------
+Tritanopia means someone is missing their S-cones which are responsible for perceiving short wavelength light, in other words, blue.
+As a result, people with this type of colorblindness may confuse blue for green and yellow for violet/pink colors.
+Tritanopia is considered extremely rare unlike protanopia and deuteranopia, with tritanopia supposedly effecting 1 in 10,000 people.
+The world for people with tritanopia, as a result, is seen in pinks and yellows and greens.
+------------------------------------------------------------------------------------------------------------------------------------------------
+Evaluating color palette visibility for tritanopia
+Pick three colors in a color palette.
+Please enter color 1 keeping the values within rgb range, 0-255:
+217 98 2  
+Color within range. storing in color palette..
+Please enter color 2 keeping the values within rgb range, 0-255:
+134 19 7
+Color within range. storing in color palette..
+Please enter color 3 keeping the values within rgb range, 0-255:
+256 14 1
+Colors out of range...re-enter please.
+Please enter color 3 keeping the values within rgb range, 0-255:
+255 14 1
+Color within range. storing in color palette..
+Color 1: Not visible
+Color 2: Not visible
+Color 3: Not visible
+Color 1 and color 2 are visible and not too close in color.
+Color 1 and color 3 are visible and not too close in color.
+Color 2 and color 3 are visible and not too close in color.
+Colors are all visible to somone with tritanopia
+
+```
