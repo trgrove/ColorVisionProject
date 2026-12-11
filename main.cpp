@@ -6,6 +6,47 @@
 
 using namespace std;
 
+class guideAndInstructions{
+  private:
+  int colorAmount;
+  string instructions;
+
+  public:
+  guideAndInstructions (int maxNumber){
+  colorAmount = maxNumber;
+  instructions = "Welcome to my pallete evaluation for people with certain types of colorblindness!\nThis program can evaluate three colors and tell you whether the color is visible at all, [i.e. if it's too dark/light]\nand compare whether two colors are too close in similarity for someone with either tritanopia, deuteranopia, or protanopia to be able to differentiate between.\nI'm using a variation of the euclidian distance equation to measure the distance between colors in RGB form!\nI highly reccommed looking into it, very insteresting!!";
+  }
+
+  void introductionAndExplanation(){
+    cout << "This program evaluates " << colorAmount << " colors in a pallete." << endl;
+    cout << "Introduction ===================================================================================================================================================\n" << instructions << endl;
+    cout << "=================================================================================================================================================================" << endl;
+    }
+
+  void explainTypesOfColorblindness(const string& type){
+    cout << "TYPE OF COLOR BLINDNESS SELECTED: [" << type << "]" << endl;
+    if (type == "protanopia"){
+      cout << "------------------------------------------------------------------------------------------------------------------------------------------------" << endl;
+      cout << "Protanopia darkens the L-cones in the eye which are responsible for percieving long wavelength light, in other words, the color red.\nAs a result, people with protanopia can confuse red for green and green for red." << endl; 
+      cout << "Depennding on how severe, they may not percieve the color red at all.\nBecause of this, they percive the world in mostly blues and yellows." << endl;
+      cout << "------------------------------------------------------------------------------------------------------------------------------------------------" << endl;
+
+    }
+    if (type == "deuteranopia"){
+      cout << "------------------------------------------------------------------------------------------------------------------------------------------------" << endl;
+      cout << "Deuteranopia means somone is missing their M-cones, responsible for percieving medium wavelength light, in other words, red-green colors.\nAs a result, reds and greens are percieved as the same color, they can't tell the difference between them." << endl;
+      cout << "Deuteranopia is not to be mixed with deuteranomoly.\nThe difference is Deuteanopia is the complete lack of M-cones in the eyes.\nDeuteranomoly is a shifted sensitivity of the M-cones towards longer wavelengths of light, red." << endl;
+      cout << "------------------------------------------------------------------------------------------------------------------------------------------------" << endl;   
+    }
+    if (type == "tritanopia"){
+      cout << "------------------------------------------------------------------------------------------------------------------------------------------------" << endl;
+      cout << "Tritanopia means someone is missing their S-cones which are responsible for perceiving short wavelength light, in other words, blue.\nAs a result, people with this type of colorblindness may confuse blue for green and yellow for violet/pink colors." << endl;
+      cout << "Tritanopia is considered extremely rare unlike protanopia and deuteranopia, with tritanopia supposedly effecting 1 in 10,000 people.\nThe world for people with tritanopia, as a result, is seen in pinks and yellows and greens." << endl;
+      cout << "------------------------------------------------------------------------------------------------------------------------------------------------" << endl;
+    }
+  }
+};
+
 struct rgb{
   int r, g ,b;
 };
@@ -21,14 +62,17 @@ int main (){
   string colorBlindnessType;
   int colorMax = 3;         //sets the max amount of colors to be compared in a palette at 3
 
-  cout << "Hello! Please enter type of colorblindness below:\n (protanopia, deuteranopia, tritanopia)" << endl;
+  guideAndInstructions intro(colorMax);
+  intro.introductionAndExplanation();
+
+  cout << "Please enter type of colorblindness below:\n (protanopia, deuteranopia, tritanopia)" << endl;
   cin >> colorBlindnessType;
     while(colorBlindnessType != "protanopia" && colorBlindnessType !="deuteranopia" && colorBlindnessType != "tritanopia"){
       cout << "it's not that hard to spell bruh lock in..." << endl;
       cin >> colorBlindnessType;
     }
 
-    
+    intro.explainTypesOfColorblindness(colorBlindnessType);
 
   cout << "Evaluating color palette visibility for " << colorBlindnessType << endl;
 
@@ -125,12 +169,3 @@ void saveFinalEvaluation(const vector<rgb>& colorPalette, const string& colorBli
     }
     outFile.close();
 }
-
-
-       
-    
-    
-       
-
-
-
