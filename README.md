@@ -11,7 +11,7 @@ This code is similar to the last however, the palette size now only allows for t
 
 **version 3.0 updates**
 
-No code from previous deliverable was altered or deleted. I added class to allow for more directions for the program as well as information about each type of colorblindness after the user selects one as the first step in the program. Colors are inputted in RGB form as follows: 000 000 000 only allowing for values withing 0-255. The directions give information about how the program works as well as what I use to calculate the distance between colors and how I use that to compare colors inputted to each other. Overall, the code really isn't much different from version 2.0, just more context and instructions for the entire program.
+No code from previous deliverable was altered or deleted. I added class to allow for more directions for the program as well as information about each type of colorblindness after the user selects one as the first step in the program. Colors are inputted in RGB form as follows: 000 000 000 only allowing for values within 0-255. The directions give information about how the program works as well as what I use to calculate the distance between colors and how I use that to compare colors inputted to each other. Overall, the code really isn't much different from version 2.0, just more context and instructions for the entire program.
 
 ## Developer
 
