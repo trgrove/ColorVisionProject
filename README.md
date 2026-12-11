@@ -9,6 +9,10 @@ This code allows you to test for either Protanopia, Tritanopia or Deuteranopia. 
 
 This code is similar to the last however, the palette size now only allows for three colors max at a time. It will compare colors using the Euclidian equation for RGB colors to tell the distance between two colors. Once that distance is determined, the program checks if the distance is larger than a set number of my choosing. Additionally it'll tell you whether the color is too dark to see as well and will return "not visible" for colors too dark to be able to see in general as some types of colorblindness can make one color appear darker than it should be. However, the program runs the same in many ways asking for colors in RGB form where you input in this format: 000 000 000. If the color is out of range of 0-255, the program will now simply ask for the color again rather than quitting the whole program and the same goes for if the available types of color blindness are misspelled in any way.
 
+**version 3.0 updates**
+
+No code from previous deliverable was altered or deleted. I added class to allow for more directions for the program as well as information about each type of colorblindness after the user selects one as the first step in the program. The directions give information about how the program works as well as what I use to calculate the distance between colors and how I use that to compare colors inputted to each other. Overall, the code really isn't much differnt from version 2.0, just more context and instructions for the entire program.
+
 ## Developer
 
 Tatum Grove
